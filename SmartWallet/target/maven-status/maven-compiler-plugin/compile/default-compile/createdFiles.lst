@@ -1,0 +1,10 @@
+com\smartwallet\Main.class
+com\smartwallet\model\Transaction$TransactionType.class
+com\smartwallet\data\FileManager.class
+com\smartwallet\model\Transaction.class
+com\smartwallet\ui\DashboardPanel.class
+com\smartwallet\ui\BudgetPanel.class
+com\smartwallet\ui\MainFrame.class
+com\smartwallet\ui\HistoryPanel$1.class
+com\smartwallet\ui\HistoryPanel.class
+com\smartwallet\ui\AddTransactionPanel.class
